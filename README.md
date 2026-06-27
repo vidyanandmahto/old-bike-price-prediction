@@ -46,19 +46,15 @@ bike-price-prediction/
 ├── Data/
 │   └── Used_Bikes.csv
 │
-├── Notebook/
-│   └── bike_price_prediction.ipynb
+├── Data_clean_tool/
+│   └── bike_code.ipynb
 │
 ├── templates/
-│   ├── index.html
-│   ├── project.html
-│   ├── about.html
-│   ├── contact.html
-│   └── history.html
-│
-└── static/
-    ├── css/
-    └── images/
+   ├── index.html
+   ├── project.html
+   ├── about.html
+   ├── contact.html
+   └── history.html
 ```
 
 ---
