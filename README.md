@@ -102,7 +102,7 @@ Performance Metrics:
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/bike-price-prediction.git
+git clone https://github.com/vidyanandmahto/bike-price-prediction.git
 ```
 
 Move into the project folder
